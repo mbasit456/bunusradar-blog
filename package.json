@@ -7,7 +7,7 @@
   },
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "next build && node scripts/postbuild-cloudflare.cjs",
     "start": "next start",
     "post:new": "node scripts/generate-post.js",
     "publish:auto": "node scripts/publish.js",
