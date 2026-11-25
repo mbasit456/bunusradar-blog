@@ -63,6 +63,22 @@ function gravity_seo_agency_scripts() {
         true
     );
 
+    // Three.js 3D WebGL Engine & Star SEO 3D Scroll Journey
+    wp_enqueue_script(
+        'three-js-cdn',
+        'https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js',
+        array(),
+        'r128',
+        true
+    );
+    wp_enqueue_script(
+        'starseo-3d-scroll',
+        get_template_directory_uri() . '/assets/js/starseo-3d-scroll.js',
+        array('three-js-cdn'),
+        '1.0.0',
+        true
+    );
+
     if ( is_singular() && comments_open() && get_option( 'thread_comments' ) ) {
         wp_enqueue_script( 'comment-reply' );
     }

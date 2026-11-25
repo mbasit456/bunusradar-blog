@@ -35,6 +35,9 @@ export default function Footer() {
   };
 
   const pathname = usePathname();
+  if (pathname?.startsWith('/3d')) {
+    return null;
+  }
 
   return (
     <footer className="bg-[#121f45] text-white mt-20 border-t border-slate-800 relative">

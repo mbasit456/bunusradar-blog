@@ -481,6 +481,12 @@ const AVISTA_HEADER_HTML = `
           <li><a href="case-studies.html">Case Studies</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="contact.html">Contact</a></li>
+          <li>
+            <a href="#starseo-3d-hud" class="d-flex align-items-center gap-1.5" style="color: #ffaa40; font-weight: 700; font-family: 'Geist Mono', monospace; font-size: 13px;">
+              <span style="display:inline-block; width:6px; height:6px; border-radius:50%; background:#fd3f00; box-shadow:0 0 8px #fd3f00;"></span>
+              3D SCROLL
+            </a>
+          </li>
         </ul>
 
         <!-- Right CTA -->
@@ -572,6 +578,9 @@ const AVISTA_FOOTER_HTML = `
   <script src="assets/js/SplitText.min.js"></script>
   <script src="assets/js/lenis.min.js"></script>
   <script src="assets/js/cursor.js"></script>
+  <!-- Three.js & Star SEO 3D WebGL Scroll Experience -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="assets/js/starseo-3d-scroll.js"></script>
 
   <script>
     // Initialize Lenis Smooth Inertia Scroll

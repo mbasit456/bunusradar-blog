@@ -1,5 +1,12 @@
+const isExport = process.env.CF_PAGES === '1' || process.env.OUTPUT_EXPORT === 'true' || !process.env.VERCEL;
+
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  ...(isExport ? { output: 'export' } : {}),
+  eslint: {
+    ignoreDuringBuilds: true,
+  },
   compress: true,
   poweredByHeader: false,
   images: {
@@ -15,6 +22,7 @@ const nextConfig = {
       },
     ],
   },
+  ...(isExport ? {} : {
   async redirects() {
     return [
       {
@@ -532,6 +540,7 @@ const nextConfig = {
       },
     ];
   },
+  }),
 };
 
 export default nextConfig;

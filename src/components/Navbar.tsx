@@ -61,6 +61,10 @@ export default function Navbar({ trendingPosts = [] }: NavbarProps) {
   const currentTrending = items[trendingIndex] || items[0];
   const pathname = usePathname();
 
+  if (pathname?.startsWith('/3d')) {
+    return null;
+  }
+
   const handleSearchSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (searchQuery.trim()) {
@@ -146,7 +150,15 @@ export default function Navbar({ trendingPosts = [] }: NavbarProps) {
               AI Business
             </Link>
 
-            <Link
+                        <Link
+              href="/3d"
+              className="px-3 py-1.5 text-xs font-bold uppercase tracking-wider text-cyan-300 hover:text-white bg-cyan-950/70 border border-cyan-500/50 hover:bg-cyan-900/70 rounded-full transition-all flex items-center gap-1.5 shadow-[0_0_15px_rgba(6,182,212,0.3)] whitespace-nowrap"
+            >
+              <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse" />
+              <span>3D World</span>
+            </Link>
+
+<Link
               href="/tools"
               className="px-2.5 py-1.5 text-xs font-bold uppercase tracking-wider text-white hover:text-[#f9b44d] hover:bg-white/10 rounded transition-colors whitespace-nowrap"
             >
